@@ -1,4 +1,4 @@
-//Insetons Sort: the sorted array one leement at a time ..
+//Insertion Sort: the sorted array one leement at a time ..
 import java.util.*;
 class insertionSort{
     static void insertion(int[] arr){
@@ -6,7 +6,7 @@ class insertionSort{
             int key=arr[i];
             int j=i-1;
             while(j>=0 && arr[j]>key){
-                arr[j+1]=arr[j];
+                arr[j+1]=arr[j];   
                 j--;
             }
             arr[j+1]=key;

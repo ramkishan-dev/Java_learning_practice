@@ -1,7 +1,7 @@
 public class checkSorted{
     static boolean checkSorted(int [] arr){
-        for(int a=1; a<arr.length; a++){
-            if(arr[a]<arr[a-1]){
+        for(int a=0; a<arr.length; a++){
+            if(arr[a]<arr[a+1]){
                 return false;
             }
         }
