@@ -1,4 +1,3 @@
-
 public class basicProgram {
     public static void main(String[] args) {
         String s1 = "Ja" + "va";
